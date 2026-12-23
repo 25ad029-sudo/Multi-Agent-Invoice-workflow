@@ -1,0 +1,18 @@
+
+{
+    "PO101": {
+        "po_number": "PO101",
+        "quantity": 100,
+        "amount": 4000000
+    },
+    "PO102": {
+        "po_number": "PO102",
+        "quantity": 50,
+        "amount": 2000000
+    },
+    "PO103": {
+        "po_number": "PO103",
+        "quantity": 75,
+        "amount": 3000000
+    }
+}
